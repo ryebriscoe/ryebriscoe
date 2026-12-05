@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=560&lines=CS+Student+%40+CSU+Monterey+Bay;Software+Engineering+%2B+AI%2FML;Computer+Vision+%C2%B7+Automation+%C2%B7+Full-Stack;NCAA+D2+Basketball+Player" alt="Typing SVG" />
 
-[Portfolio](https://ryebriscoe.github.io) · [Resume](https://ryebriscoe.github.io/assets/docs/ariya-briscoe-resume.pdf) · [LinkedIn](https://www.linkedin.com/in/ariya-briscoe-523b653aa/)
+[Portfolio](https://ariyabriscoe.dev) · [Resume](https://ariyabriscoe.dev/assets/docs/ariya-briscoe-resume.pdf) · [LinkedIn](https://www.linkedin.com/in/ariya-briscoe-523b653aa/)
 
 </div>
 
@@ -96,6 +96,6 @@ Responsive multi-page sites for 3 small-business clients: a wellness practice, a
 
 [![Email](https://img.shields.io/badge/Email-ariyabriscoe%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:ariyabriscoe@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ariya%20Briscoe-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ariya-briscoe-523b653aa/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-ryebriscoe.github.io-222222?style=flat&logo=githubpages&logoColor=white)](https://ryebriscoe.github.io)
+[![Portfolio](https://img.shields.io/badge/Portfolio-ariyabriscoe.dev-222222?style=flat&logo=githubpages&logoColor=white)](https://ariyabriscoe.dev)
 
 </div>
