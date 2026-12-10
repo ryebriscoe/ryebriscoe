@@ -33,7 +33,7 @@ What I'm into right now:
 <tr>
 <td width="50%" valign="top">
 
-**🏀 B.A.D. (Basketball Action Detector)** *(in progress)*
+**🏀 B.A.D. (Basketball Action Detector)**
 
 Computer vision pipeline that watches NBA broadcast footage and names the play being run, like pick and roll, horns, or floppy. RF-DETR finds the players, ByteTrack follows them, EasyOCR reads the scoreboard, and Qwen3-VL makes the call.
 
@@ -46,7 +46,7 @@ Computer vision pipeline that watches NBA broadcast footage and names the play b
 
 Fully hands-off pipeline that writes, narrates, builds, and posts kids' educational shorts to YouTube, Instagram, and TikTok. 200+ videos and 600K+ views so far.
 
-`Claude API` `gTTS` `FFmpeg` `n8n` `Railway`
+`LLM` `gTTS` `FFmpeg` `n8n` `Railway`
 
 </td>
 </tr>
