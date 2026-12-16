@@ -65,7 +65,7 @@ Turned my old desktop into a media, photo, and file server. Everything runs in D
 </td>
 <td width="50%" valign="top">
 
-**🎮 [GameVault](https://gamevault.paisatecni.co/)** *(team project)*
+**🎮 [GameVault](https://github.com/ryebriscoe/Gamevault)** *(team project)* · [live site](https://gamevault.paisatecni.co/)
 
 Web app for searching games through the IGDB API and keeping your own library with statuses, ratings, notes, and favorites. I built the MySQL schema and the user auth: bcrypt passwords, sessions, and protected routes.
 
