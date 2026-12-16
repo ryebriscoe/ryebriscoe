@@ -12,8 +12,9 @@ I'm a Computer Science student at CSU Monterey Bay (Software Engineering concent
 
 What I'm into right now:
 
+- 🎓 Finished my capstone: the **IBM AI Engineering**, **Generative AI with LLMs**, and **Google Project Management** certificates
+- 🤖 Running a **RAG chatbot** on my portfolio site that answers questions about me, built on LangChain
 - 🏀 Building **B.A.D.**, a research project that figures out which offensive play is being run in NBA footage
-- 🤖 Working through **IBM AI Engineering**, **Generative AI with LLMs**, and **Google Project Management** certificates for my capstone
 - 💻 Building websites for small businesses as a freelance web developer
 - 🎯 Looking for entry-level software engineering and AI/ML roles
 
@@ -23,7 +24,9 @@ What I'm into right now:
 
 <img src="https://skillicons.dev/icons?i=py,java,c,cpp,js,html,css&perline=7" />
 <br />
-<img src="https://skillicons.dev/icons?i=spring,flask,sklearn,postgres,sqlite,docker,aws,git,github,cloudflare&perline=10" />
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,flask,nodejs,express,spring,postgres,mysql,sqlite&perline=10" />
+<br />
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,docker,aws,git,github,cloudflare&perline=7" />
 
 </div>
 
@@ -33,13 +36,44 @@ What I'm into right now:
 <tr>
 <td width="50%" valign="top">
 
+**🤖 [Portfolio RAG Chatbot](https://github.com/ryebriscoe/portfolio-chatbot)**
+
+The chat bubble on [ariyabriscoe.dev](https://ariyabriscoe.dev). It answers questions about my coursework, projects, and certs using only my site's content, links its sources, and says so when it doesn't know. Runs on LangChain and scored 100% on answer accuracy and refusals on a 32-question test set.
+
+`Python` `LangChain` `RAG` `Gradio` `Hugging Face` `Groq`
+
+</td>
+<td width="50%" valign="top">
+
 **🏀 B.A.D. (Basketball Action Detector)**
 
-Computer vision pipeline that watches NBA broadcast footage and names the play being run, like pick and roll, horns, or floppy. RF-DETR finds the players, ByteTrack follows them, EasyOCR reads the scoreboard, and Qwen3-VL makes the call.
+Computer vision pipeline that watches NBA broadcast footage and names the play being run, like pick and roll, horns, or floppy. RF-DETR finds the players, ByteTrack follows them, EasyOCR reads the scoreboard, a homography maps them onto the court, and Qwen3-VL makes the call.
 
 `Python` `Qwen3-VL` `RF-DETR` `ByteTrack` `EasyOCR`
 
 </td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**🖥️ Self-Hosted Home Server**
+
+Turned my old desktop into a media, photo, and file server. Everything runs in Docker with the GPU passed through for transcoding and photo search, remote access goes through Tailscale with no open ports, and restic makes nightly encrypted backups to a local drive and Backblaze B2.
+
+`Ubuntu` `Docker Compose` `Tailscale` `restic` `Jellyfin` `Immich`
+
+</td>
+<td width="50%" valign="top">
+
+**🎮 [GameVault](https://gamevault.paisatecni.co/)** *(team project)*
+
+Web app for searching games through the IGDB API and keeping your own library with statuses, ratings, notes, and favorites. I built the MySQL schema and the user auth: bcrypt passwords, sessions, and protected routes.
+
+`Node.js` `Express` `EJS` `MySQL` `bcrypt`
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 **🎬 Automated Short-Form Video Pipeline**
@@ -47,18 +81,6 @@ Computer vision pipeline that watches NBA broadcast footage and names the play b
 Fully hands-off pipeline that writes, narrates, builds, and posts kids' educational shorts to YouTube, Instagram, and TikTok. 200+ videos and 600K+ views so far.
 
 `LLM` `gTTS` `FFmpeg` `n8n` `Railway`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**🎓 Course Management Platform** *(team project)*
-
-Canvas-style platform built with a team for CST 438, split into separate registrar, gradebook, and frontend services and deployed to AWS.
-[registrar](https://github.com/cst438-team03-org0/cst438-team-03-registrar) · [gradebook](https://github.com/cst438-team03-org0/cst438-team03-gradebook) · [frontend](https://github.com/cst438-team03-org0/cst438-team03-frontend)
-
-`Java` `Spring Boot` `JavaScript` `AWS`
 
 </td>
 <td width="50%" valign="top">
@@ -77,6 +99,7 @@ Responsive multi-page sites for 3 small-business clients: a wellness practice, a
 
 | Repo | What it is |
 |---|---|
+| CST 438 course platform ([registrar](https://github.com/cst438-team03-org0/cst438-team-03-registrar) · [gradebook](https://github.com/cst438-team03-org0/cst438-team03-gradebook) · [frontend](https://github.com/cst438-team03-org0/cst438-team03-frontend)) | Canvas-style team project in Java and Spring Boot, split into services and deployed to AWS |
 | [mmu-simulator](https://github.com/ryebriscoe/mmu-simulator) | Memory management unit simulator in C, with base and bounds plus paging |
 | [cpu-scheduler](https://github.com/ryebriscoe/cpu-scheduler) | FIFO, Round Robin, SJF, and Priority scheduling compared in C |
 | [memory-allocator](https://github.com/ryebriscoe/memory-allocator) | My own `malloc` and `free` with first, best, and worst fit |
