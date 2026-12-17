@@ -76,11 +76,11 @@ Web app for searching games through the IGDB API and keeping your own library wi
 <tr>
 <td width="50%" valign="top">
 
-**🎬 Automated Short-Form Video Pipeline**
+**🎓 Course Management Platform** *(CST 438 team project)*
 
-Fully hands-off pipeline that writes, narrates, builds, and posts kids' educational shorts to YouTube, Instagram, and TikTok. 200+ videos and 600K+ views so far.
+Canvas-style app for courses, enrollments, assignments, and grades, built as separate [registrar](https://github.com/cst438-team03-org0/cst438-team-03-registrar), [gradebook](https://github.com/cst438-team03-org0/cst438-team03-gradebook), and [frontend](https://github.com/cst438-team03-org0/cst438-team03-frontend) services and deployed to AWS.
 
-`LLM` `gTTS` `FFmpeg` `n8n` `Railway`
+`Java` `Spring Boot` `JavaScript` `REST APIs` `AWS EC2`
 
 </td>
 <td width="50%" valign="top">
@@ -99,7 +99,6 @@ Responsive multi-page sites for 3 small-business clients: a wellness practice, a
 
 | Repo | What it is |
 |---|---|
-| CST 438 course platform ([registrar](https://github.com/cst438-team03-org0/cst438-team-03-registrar) · [gradebook](https://github.com/cst438-team03-org0/cst438-team03-gradebook) · [frontend](https://github.com/cst438-team03-org0/cst438-team03-frontend)) | Canvas-style team project in Java and Spring Boot, split into services and deployed to AWS |
 | [mmu-simulator](https://github.com/ryebriscoe/mmu-simulator) | Memory management unit simulator in C, with base and bounds plus paging |
 | [cpu-scheduler](https://github.com/ryebriscoe/cpu-scheduler) | FIFO, Round Robin, SJF, and Priority scheduling compared in C |
 | [memory-allocator](https://github.com/ryebriscoe/memory-allocator) | My own `malloc` and `free` with first, best, and worst fit |
